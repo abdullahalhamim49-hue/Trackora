@@ -1,0 +1,35 @@
+{
+  "entities": {
+    "users": {
+      "title": "Users",
+      "description": "User profiles",
+      "properties": {
+        "id": { "type": "string" },
+        "email": { "type": "string" },
+        "name": { "type": "string" },
+        "avatarUrl": { "type": "string" },
+        "authProvider": { "type": "string" },
+        "createdAt": { "type": "string" },
+        "lastSyncTime": { "type": "string" }
+      }
+    },
+    "userData": {
+      "title": "User Data",
+      "description": "User study planner complete synced data state",
+      "properties": {
+        "id": { "type": "string" },
+        "profile": { "type": "object" },
+        "subjects": { "type": "array" },
+        "notes": { "type": "array" },
+        "tasks": { "type": "array" },
+        "exams": { "type": "array" },
+        "flashcards": { "type": "array" },
+        "prayers": { "type": "array" },
+        "prayerHistory": { "type": "object" },
+        "studySessions": { "type": "array" },
+        "targets": { "type": "array" },
+        "updatedAt": { "type": "string" }
+      }
+    }
+  }
+}

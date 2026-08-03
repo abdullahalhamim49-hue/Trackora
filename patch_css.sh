@@ -1,0 +1,10 @@
+sed -i 's/--bg-main: #0B0B0D;/--bg-main: #090909;/g' src/index.css
+sed -i 's/--bg-card: #141416;/--bg-card: #181F2F;/g' src/index.css
+sed -i 's/--bg-surface: #1A1A1D;/--bg-surface: #1F2940;/g' src/index.css
+sed -i 's/--bg-surface-elevated: #222225;/--bg-surface-elevated: #121826;/g' src/index.css
+sed -i 's/--bg-card-hover: #1A1A1D;/--bg-card-hover: #1F2940;/g' src/index.css
+sed -i 's/--border-main: #27272A;/--border-main: rgba(255,255,255,0.08);/g' src/index.css
+sed -i 's/--border-subtle: #1F1F22;/--border-subtle: rgba(255,255,255,0.04);/g' src/index.css
+sed -i 's/--border-strong: #3F3F46;/--border-strong: rgba(255,255,255,0.12);/g' src/index.css
+sed -i 's/--text-secondary: #A1A1AA;/--text-secondary: rgba(255,255,255,0.72);/g' src/index.css
+sed -i 's/--text-muted: #52525B;/--text-muted: rgba(255,255,255,0.45);/g' src/index.css

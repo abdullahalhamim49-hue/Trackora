@@ -1,0 +1,6 @@
+{
+  "name": "Trackora",
+  "description": "Trackora is a powerful productivity app designed to help students organize their syllabus, plan daily study sessions, track progress, manage revision schedules, take notes, and achieve academic goals efficiently.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
